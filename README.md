@@ -23,9 +23,9 @@ For reminders to actually happen, an apifs server needs to be running. For this 
 Note: Only one apifs instance can be run by the same user.
 
 ### Usage
-Synopsis: apifs <command> [options]
+Synopsis: `apifs <command> [options]`
 
-Commands:
+ ```Commands:
     help            Prints out this message.
     start           Starts the notification server.
     stop            Stops the notification server.
@@ -46,3 +46,4 @@ Options:
     -n           Used with note to set a name for a note, to show or delete, it specifies that a note is to be shown or deleted, after it the name of the note has to be specified
     -r           To show or delete, it specifies that a reminder is to be shown or deleted, after it the id of the reminder has to be specified
     --desc       Used to set description for notifications and notes. Note that this needs to be the last option, because everything after it will be interpreted as part of --desc
+```
